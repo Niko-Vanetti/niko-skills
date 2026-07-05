@@ -1,0 +1,16 @@
+{
+  "vault_path": "",
+  "auto_detect": true,
+  "_comentario": "Copia este archivo a config.json y pon la ruta de tu carpeta de notas en vault_path. Si lo dejas vacío y auto_detect es true, las skills intentarán encontrar tu vault de Obsidian solas. Sin vault, las skills funcionan igual.",
+  "carpetas": {
+    "niko-trabajo": ["Trabajo", "CV", "Carrera"],
+    "niko-clientes": ["Clientes", "Prospeccion", "Negocio"],
+    "niko-presentacion": ["Presentaciones", "Charlas"],
+    "niko-webdev": ["Proyectos", "Web", "Diseno"],
+    "niko-marketing": ["Marketing", "Marca", "Redes"],
+    "niko-automatizacion": ["Automatizaciones", "Procesos"],
+    "niko-ide": ["IDE", "Verilog", "Hardware"],
+    "niko-seguridad": ["Seguridad"],
+    "niko-tokens": ["Notas"]
+  }
+}

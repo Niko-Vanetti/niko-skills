@@ -1,0 +1,15 @@
+# Datos personales/reales — nunca se suben a ningún repo (regla de las propias skills)
+_cerebro/config.json
+Niko-clientes/prospectos.json
+niko-trabajo/mis-habilidades.json
+
+# Skills con contexto de negocio/proyecto propio — nunca a GitHub (ni privado ni público)
+/niko-apuntes/
+/niko-automatizacion/
+/niko-ide/
+/niko-ieee/
+/niko-marketing/
+/niko-presentacion/
+/niko-trabajo/
+/niko-webdev/
+/Niko-clientes/
